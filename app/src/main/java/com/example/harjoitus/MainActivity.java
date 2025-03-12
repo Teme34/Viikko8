@@ -29,14 +29,14 @@ public class MainActivity extends AppCompatActivity {
         // Creates a listener object Source: developer.android.com
         usdButton.setOnClickListener(new View.OnClickListener() {
             public void onClick(View v) {
-                convert(1.09, "$");
+                convert(1.05, "$");
             }
         });
 
         Button gdpButton = (Button) findViewById(R.id.GDPButton);
         gdpButton.setOnClickListener(new View.OnClickListener() {
             public void onClick(View v) {
-                convert(0.84, "£");
+                convert(0.83, "£");
             }
         });
 
