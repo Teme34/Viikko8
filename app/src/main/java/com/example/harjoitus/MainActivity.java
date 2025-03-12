@@ -41,11 +41,12 @@ public class MainActivity extends AppCompatActivity {
         });
 
     }
+
     public void convert(double rate, String symbol) {
         String inputText = textInput.getText().toString();
         double euro = Double.parseDouble(inputText);
         double newRate = euro * rate;
-        String printFormat = newRate + symbol;
+        String printFormat = String.format("%s%.2f", symbol, newRate);
         textOutput.setText(printFormat);
         }
 
